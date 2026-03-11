@@ -1,0 +1,14 @@
+{
+  "name": "typescript-problem-solving",
+  "version": "1.0.0",
+  "description": "20 TypeScript problem solving tasks covering arrays, strings, recursion, generics, and async logic.",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "run:task": "ts-node"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.5",
+    "ts-node": "^10.9.2",
+    "@types/node": "^20.12.12"
+  }
+}
